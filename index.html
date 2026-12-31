@@ -98,6 +98,74 @@
   .project,.job{padding:15px}
   .contact{padding:23px 13px}
 }
+
+/* A centered visual rhythm; longer technical explanations remain easy to scan. */
+.hero{text-align:center}
+.hero h1{margin-inline:auto}
+.hero-copy{margin-inline:auto}
+.hero .meta,.hero .actions{justify-content:center}
+.hero .role{margin-inline:auto}
+.metrics{text-align:center}
+.section-head{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:10px}
+.section-head p{max-width:64ch;margin:0 auto}
+.section-head h2{margin-inline:auto}
+.filter{justify-content:center}
+.job>div:first-child{text-align:center;align-self:center}
+.job .tags{justify-content:center}
+.job ul{text-align:left}
+.project{align-items:center;text-align:center}
+.project h3{max-width:100%}
+.project>p:not(.demo-note){max-width:60ch}
+.project .architecture,.project .tags,.project .links{justify-content:center}
+.project details{text-align:left}
+.project details summary{text-align:center}
+.project details p{text-align:left}
+.project .demo-note{justify-content:center;text-align:center}
+.project .links{align-items:center}
+.skill,.edu{text-align:center}
+.skill p,.edu p{margin-inline:auto}
+.footer{justify-content:center;align-items:center;gap:24px;text-align:center}
+@media(min-width:851px){
+ .hero{display:flex;flex-direction:column;align-items:center;gap:30px;padding:68px 0 32px}
+ .hero>div:first-child{width:100%;max-width:980px}
+ .hero h1{max-width:100%;font-size:clamp(46px,6.3vw,78px);margin:14px auto 18px;line-height:1.04;letter-spacing:-.055em}
+ .hero-copy{max-width:720px;margin:16px auto 22px}
+ .hero .actions{margin-top:24px}
+ .hero-aside{width:min(100%,940px);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px 0;padding:20px 25px 24px;text-align:center;border-radius:18px}
+ .hero-aside>.eyebrow,.hero-aside>h2{grid-column:1/-1;position:relative;z-index:1}
+ .hero-aside .eyebrow{font-size:12px}
+ .hero-aside h2{font-size:22px;margin:0 0 5px}
+ .hero-aside:before{opacity:.45}
+ .focus-row{display:flex;flex-direction:column;align-items:center;gap:7px;border:0;padding:6px 16px 0;position:relative;z-index:1}
+ .focus-row + .focus-row{border-left:1px solid var(--border)}
+ .focus-row small{display:block;line-height:1.4;margin-top:3px}
+ .focus-key{width:30px;height:30px;margin:auto}
+ .metrics{margin-bottom:50px}
+ .section-head{margin-bottom:30px}
+ .job{grid-template-columns:minmax(0,1fr) minmax(0,2fr);align-items:center}
+ .job>div:first-child{padding-right:20px;border-right:1px solid var(--border)}
+ .job .tags{margin-bottom:0}
+ .skill,.edu{display:flex;flex-direction:column;justify-content:center}
+}
+@media(max-width:850px){
+ .hero{display:block}
+ .hero h1{margin-inline:auto}
+ .section-head p{margin:0 auto}
+ .footer{gap:14px}
+}
+@media(max-width:760px){
+ .hero{padding-top:36px}
+ .section-head{gap:8px}
+ .filter{justify-content:stretch}
+ .project{align-items:stretch;text-align:center}
+ .project-type,.project h3,.project>p{text-align:center}
+ .project details{width:100%}
+ .project .architecture,.project .tags,.project .links{justify-content:center}
+ .project .demo-note{align-items:center}
+ .project .repo-link,.project .text-link{justify-content:center}
+ .job>div:first-child{text-align:center}
+ .footer{flex-wrap:wrap;gap:8px 18px}
+}
 </style>
 </head>
 <body><a class="skip" href="#main">Skip to content</a><header class="nav"><div class="wrap navinner"><a class="logo" href="#home" aria-label="Muralidhar Kolimali home">MD.</a><div class="mobile-shortcuts" aria-label="Quick links"><a href="#projects">Projects</a><a class="resume-nav" href="Muralidhar_Kolimali_Resume.pdf" download>Resume</a></div><button type="button" class="menu" id="menuToggle" aria-expanded="false" aria-controls="navLinks" aria-label="Menu">Menu</button><nav class="navlinks" id="navLinks" aria-label="Main navigation"><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#contact">Contact</a><a class="resume-nav" href="Muralidhar_Kolimali_Resume.pdf" download>Resume</a></nav></div></header>
